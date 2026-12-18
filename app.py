@@ -23,6 +23,7 @@ st.set_page_config(
 # ============================================================
 
 
+st.sidebar.image("NMIMS_Logo.png", width=160)
 st.sidebar.title("FINA")
 st.sidebar.caption("Financial Analytics")
 
