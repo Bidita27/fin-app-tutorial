@@ -56,7 +56,7 @@ if selected_page == "Home":
 
     st.write(
         "An interactive platform for portfolio analysis, volatility modelling "
-        "and risk measurement across HDFC Bank, ICICI Bank and SBI."
+        "and risk measurement across SBI, PNB, Canara Bank and Indian Bank."
     )
 
     st.divider()
