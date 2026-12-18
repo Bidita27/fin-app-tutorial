@@ -52,11 +52,11 @@ selected_page = st.sidebar.selectbox(
 
 if selected_page == "Home":
 
-    st.title("FINA | Financial Analytics")
+    st.title("BankRisk | Bank Risk Analysis")
 
     st.write(
-        "A simple, interactive financial analytics application "
-        "built using Python and Streamlit."
+        "An interactive platform for portfolio analysis, volatility modelling "
+        "and risk measurement across HDFC Bank, ICICI Bank and SBI."
     )
 
     st.divider()
